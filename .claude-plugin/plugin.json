@@ -1,0 +1,22 @@
+{
+  "name": "davinci-montage",
+  "version": "1.0.0",
+  "description": "DaVinci Resolve Studio add-on for the ridhaysf-video plugin — builds an editable vertical timeline (video, graphics and Arabic captions each on its own track). Requires ridhaysf-video installed.",
+  "author": {
+    "name": "ridhaysf",
+    "url": "https://github.com/ridhaysf"
+  },
+  "homepage": "https://github.com/ridhaysf/davinci-montage",
+  "license": "MIT",
+  "keywords": [
+    "davinci-resolve",
+    "video",
+    "arabic",
+    "captions",
+    "reels"
+  ],
+  "repository": "https://github.com/ridhaysf/davinci-montage",
+  "skills": [
+    "./"
+  ]
+}
